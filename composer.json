@@ -14,7 +14,7 @@
         "symfony/http-client": "^6.4 || ^7.0 || ^8.0"
     },
     "require-dev": {
-        "bitexpert/phpstan-magento": "^0.44",
+        "bitexpert/phpstan-magento": "^0.45",
         "magento/magento-coding-standard": "^41",
         "phpstan/extension-installer": "^1.4",
         "phpstan/phpstan": "^2.3",
